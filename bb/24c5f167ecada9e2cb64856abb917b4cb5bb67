@@ -1,0 +1,14 @@
+crates/project/src/agent_server_store.rs
+  h_2de9cc37cded86 2131-2165
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "bb24c5f167ecada9e2cb64856abb917b4cb5bb67",
+  "prompts": {},
+  "humans": {
+    "h_2de9cc37cded86": {
+      "author": "elvis kahoro <github@elvis.ai>"
+    }
+  }
+}
